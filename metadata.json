@@ -1,0 +1,6 @@
+{
+  "name": "DraftForge Pro CAD",
+  "description": "Browser-based Engineering Drafting, Parametric Mechanical Generator, 3-View Orthographic Blueprint, and GD&T/Tolerance Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
